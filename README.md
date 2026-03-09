@@ -1,0 +1,2 @@
+# Traffic-simulation-project-in-Gulshan-1-intersection-Dhaka
+I completed my first traffic simulation project modeling the Gulshan-1 intersection in Dhaka, covering four major approaches. Using a microscopic model with network geometry, routing, traffic demand, and signal control, I analyzed congestion and vehicle flow, gaining insight into how simulation supports data-driven transportation planning.
